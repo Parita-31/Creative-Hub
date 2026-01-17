@@ -1,0 +1,16 @@
+opencv-python
+numpy
+networkx
+matplotlib
+pretty_midi
+pygame
+sounddevice
+librosa
+noisereduce
+scipy
+SpeechRecognition
+googletrans==4.0.0-rc1
+gTTS
+fpdf
+python-pptx
+Pillow
